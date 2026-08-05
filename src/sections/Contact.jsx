@@ -7,7 +7,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: 'Location',
-    value: 'Phoenix, AZ',
+    value: 'Atlanta, GA',
     href: '#',
   },
 ];

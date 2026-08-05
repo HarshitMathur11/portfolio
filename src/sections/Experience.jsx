@@ -4,7 +4,7 @@ const experiences = [
     role: 'Summer Research Intern',
     company: 'Arizona State University',
     description:
-      'Conducted a comprehensive literature review of 16 major conferences including NeurIPS and CHI between the period of 2002 and 2025 to identify research addressing online survey fraud. Designed and implemented a keyword based filtering pipeline to preprocess thousands of papers and validated the papers relevant to the area of online survey fraud (examples like bot attacks, participant spoofing among others).',
+      'Built a high throughput Python ETL pipeline scrape, parse and analyze papers across 16 major conferences and journals spanning 2002-2025. Engineered automated keyword validation and NLP filtering models across 10,000+ papers, reducing manual inspection time by 20% while identifying papers related to online survey fraud like bots, participant spoofing, etc.',
     current: false,
   },
   {

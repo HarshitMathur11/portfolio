@@ -2,20 +2,33 @@ import { ArrowUpRight, Github } from 'lucide-react';
 import { AnimatedBorderButton } from '@/components/AnimatedBorderButton';
 const projects = [
   {
-    title: 'Resume Analysis using AI',
+    title: 'StAI - Neural Style Transfer Application',
     description:
-      'Built a full-stack AI resume analyzer with secure serverless authentication and an automated ATS scoring engine for instant feedback.',
-    image: '/projects/p1.png',
-    tags: ['React', 'NodeJS', 'MongoDB', 'TailwindCSS', 'Express'],
-    github: '#',
+      'Machine learning web application that dynamically transfers artistic style of one image to another using a custom Adaptive Instance Normalization (AdaIN) network.',
+    image: '/projects/pj1.png',
+    tags: ['Python', 'PyTorch', 'Flask', 'HTML', 'CSS', 'Javascript'],
+    github: 'https://github.com/HarshitMathur11/nstAI',
   },
   {
-    title: 'Subscription Management Service API',
+    title: 'TruePresence - AI Powered Attendance System',
     description:
-      'Developed a production ready subscription tracking API with JWT auth, bot protection, rate limiting, and automated email notifications.',
-    image: '/projects/p2.png',
-    tags: ['Node.js', 'MongoDB', 'Express', 'Javascript'],
-    github: '#',
+      'Full stack, AI powered attendance system that automates classroom attendance using multi-modal biometric verifiation. ',
+    image: '/projects/pj2.png',
+    tags: [
+      'Python',
+      'NumPy',
+      'Pandas',
+      'Scikit-learn',
+      'DLib',
+      'Librosa',
+      'Resemblyzer',
+      'Supabase',
+      'FastAPI',
+      'HTML',
+      'CSS',
+      'Javascript',
+    ],
+    github: 'https://github.com/HarshitMathur11/TruePresence',
   },
 ];
 
